@@ -6,8 +6,6 @@ Output:
 Command run:
 python run_local.py --all
 
-Output:
-
 --- 01_user_signup_valid.json ---
 {
   "status": "ok",
@@ -70,3 +68,32 @@ Output:
   ]
 }
 
+--- 06_file_upload_invalid_missing_field.json ---
+{
+  "status": "error",
+  "message": "Event rejected",
+  "data": null,
+  "errors": [
+    "Invalid uploader email"
+  ]
+}
+
+--- 07_unknown_type.json ---
+{
+  "status": "error",
+  "message": "Event rejected",
+  "data": null,
+  "errors": [
+    "Unsupported event type: DEVICE_EVENT"
+  ]
+}
+
+--- 08_bad_json_structure.json ---
+{
+  "status": "error",
+  "message": "Event rejected",
+  "data": null,
+  "errors": [
+    "Event must be a dictionary"
+  ]
+}
